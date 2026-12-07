@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hesap ve Veri Silme — SenaryoMatik</title><link rel="stylesheet" href="yasal.css"></head>
+<body>
+<a class="geri" href="index.html">← Yasal bilgiler</a>
+<h1>Hesap ve Veri Silme</h1>
+<div class="surum">SenaryoMatik: Yazılı Hazırlık</div>
+
+<h2>Uygulamadan silme (en kolay yol)</h2>
+<div class="kutu"><p>Uygulamada <b>Profil → Veli hesabı → "Hesabı sil"</b> adımlarını izleyin. Hesabınız ve sunucudaki hesap verileriniz (e-posta, giriş kaydı, okuma ve paket hakları) hemen silinir.</p></div>
+
+<h2>Buradan silme (e-posta ve şifreyle açılmış hesaplar)</h2>
+<div class="kutu">
+<form id="sil-form" autocomplete="on">
+<p><label>E-posta<br><input id="e" type="email" required autocomplete="username" style="width:100%;padding:8px"></label></p>
+<p><label>Şifre<br><input id="s" type="password" required autocomplete="current-password" style="width:100%;padding:8px"></label></p>
+<p><button type="submit" style="padding:10px 16px">Hesabımı kalıcı olarak sil</button></p>
+<p id="sonuc" role="status"></p>
+</form>
+<p style="font-size:13px;color:#667">Bu işlem geri alınamaz. Kalan okuma ve paket haklarınız da silinir.</p>
+</div>
+
+<h2>Google / Apple ile giriş yaptıysanız</h2>
+<div class="kutu"><p>Uygulama içinden silebilirsiniz. Uygulamaya erişemiyorsanız hesabınızla ilişkili e-posta adresinden <b>senaryomatik@gmail.com</b> adresine "hesabımı sil" yazmanız yeterlidir; en geç 30 gün içinde silinir.</p></div>
+
+<h2>Neler silinir, neler kalır?</h2>
+<div class="kutu"><ul>
+<li><b>Silinir:</b> e-posta adresi, şifre özeti, Google/Apple kullanıcı kimliği, onay kayıtları, okuma ve paket hakları.</li>
+<li><b>Zaten sunucuda tutulmaz:</b> kâğıt fotoğrafları (okuma bitince bellekten silinir). Karneler yalnızca cihazınızdadır; uygulama verisini silerek kaldırabilirsiniz.</li>
+<li><b>Kalabilir:</b> mevzuat gereği saklanması gereken mali kayıtlar ve kimliksiz teknik güvenlik kayıtları (<a href="aydinlatma.html">KVKK Aydınlatma Metni</a>'ndeki süreler boyunca).</li>
+</ul></div>
+<script src="hesap-sil.js"></script>
+</body></html>
